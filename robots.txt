@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://saleemsial1.github.io/apl-t20-league-guide/sitemap.xml
